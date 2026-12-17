@@ -42,5 +42,11 @@ BOJ를 활용한 인터넷 방송은 자유롭게 할 수 있습니다.
 즉, (1)에 있는 문제들은 (2)에 못 가고, (2)에 있는 문제들은 (1)에 갈 수 없으나
 시리즈 문제들은 (1), (2) 중에서 고르고 복사해서 따로 묶은 것일 뿐입니다.
 
+[2026-12-17]
+solved.ac class 문제들을 확인한 결과
+jungol, DOJ 등 다른 플랫폼의 문제들을 class 문제로 등록이 되어서
+훗날 "solved_ac_class_archive"라는 repository로 따로 분리합니다.
+즉, baekjoon archive에는 solved.ac class 문제들을 커밋 및 푸시하지 않습니다.
+
 참고로 정올(jungol) repository도 있으니 여기 아래 링크를 통해 jungol 소스 코드도 확인할 수 있습니다.
 https://github.com/isekaipudding/jungol-archive
