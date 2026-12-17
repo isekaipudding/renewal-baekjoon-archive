@@ -25,28 +25,33 @@ BOJ를 활용한 인터넷 방송은 자유롭게 할 수 있습니다.
 
 제가 올리는 문제들 기준은 다음과 같습니다.
 
-1. solved.ac에 나오는 class 문제들
-2. Ruby I부터 Silver V까지 class 문제들을 제외한 문제들
+1. Ruby I부터 Silver V까지 class 문제들을 제외한 문제들
+   - 플래티넘 5티어 이하부터는 0xxxx, 1xxxx, 2xxxx, 3xxxx 폴더로 세부 분류합니다. (각 티어당 20문제 이상)
+2. 그 외 백준 문제 시리즈(이때 1번 항목 문제들과 겹칠 수 있습니다.)
+(2026-12-17 이제 더 이상 baekjoon archive에는 solved.ac class 문제들을 올리지 않습니다.)
 
-[2026-12-02]
+
+[2026-12-02](폐지)
 1. 00. solved_ac class에서 00. solved_ac 문제 시리즈로 바꿉니다.
-2. 00. solved_ac 문제 시리즈에서는 다음과 같습니다.
+2. 00. solved_ac 문제 시리즈의 구성은 다음과 같습니다.
     - solved_ac class 문제들
     - 각종 문제 시리즈(예시: LCS 시리즈, N! mod P 시리즈, 수열과 쿼리 시리즈 등)
     - BOJ에 등장하지 않는 문제 목록(자작 문제)
-3. 플레티넘 5티어 이하부터는 0xxxx, 1xxxx, 2xxxx, 3xxxx 폴더로 세부 분류합니다.
-4. 플레티넘 5티어 이하는 각 티어마다 해결된 문제 수가 20개 이상이라서 원활한 정리를 위한 조치입니다.
+3. 플래티넘 5티어 이하부터는 0xxxx, 1xxxx, 2xxxx, 3xxxx 폴더로 세부 분류합니다.
+4. 플래티넘 5티어 이하는 각 티어마다 해결된 문제 수가 20개 이상이라서 원활한 정리를 위한 조치입니다.
 5. 추가로 시리즈 문제들은 따로 묶어 놓은 것이라서 이전 기준의 영향을 받지 않습니다.
     (1) solved.ac에 나오는 class 문제들
     (2) Ruby I부터 Silver V까지 class 문제들을 제외한 문제들
 즉, (1)에 있는 문제들은 (2)에 못 가고, (2)에 있는 문제들은 (1)에 갈 수 없으나
 시리즈 문제들은 (1), (2) 중에서 고르고 복사해서 따로 묶은 것일 뿐입니다.
 
-[2026-12-17]
+
+[2026-12-17](신설)
 solved.ac class 문제들을 확인한 결과
-jungol, DOJ 등 다른 플랫폼의 문제들을 class 문제로 등록이 되어서
+jungol, DOJ 등 다른 플랫폼의 문제들이 class 문제로 등록되어서
 훗날 "solved_ac_class_archive"라는 repository로 따로 분리합니다.
 즉, baekjoon archive에는 solved.ac class 문제들을 커밋 및 푸시하지 않습니다.
+그 대신 기존 '00. solved_ac 문제 시리즈'는 '백준 문제 시리즈'로 바뀝니다.
 
-참고로 정올(jungol) repository도 있으니 여기 아래 링크를 통해 jungol 소스 코드도 확인할 수 있습니다.
+참고로 정올(jungol) repository도 있으니 아래 링크를 통해 jungol 소스 코드도 확인할 수 있습니다.
 https://github.com/isekaipudding/jungol-archive
